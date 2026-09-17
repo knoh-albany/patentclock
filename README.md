@@ -3,7 +3,7 @@
 **A standardized earliest-priority-date dataset for U.S. utility patents, 1980–2024.**
 
 Kyoungah Noh (Toss Insight) · Developed under the NBER Innovation Information Initiative (I3) Open Data Fellowship (2025)
-Data: https://doi.org/10.5281/zenodo.22226012 · Code: https://github.com/knoh-albany/patentclock · Paper: manuscript in submission · Contact: knoh@toss.im
+Data: https://doi.org/10.5281/zenodo.22226012 · Code: https://github.com/knoh-albany/patentclock · Paper: [SSRN preprint](https://ssrn.com/abstract=7468067) (under review) · Contact: knoh@toss.im
 
 ## What this is
 
