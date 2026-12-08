@@ -56,7 +56,7 @@ Built from four USPTO PatentsView bulk tables — `g_patent`, `g_application`, `
 | `foreign_country_filed`, `foreign_filing_date` | Earliest foreign priority claim, if any (empty if none) |
 | `family_size`, `family_order` | Documents in the domestic chain; this document's rank by filing date |
 | `patent_type`, `patent_title`, `wipo_kind`, `num_claims` | Bibliographic fields |
-| `qc_flag` | Empty (clean, 99.98%), `invalid_priority_year` (260 patents; raw date corruptions, e.g. `0110-08-04` for 2010-08-04), `pre1970_review` (427 patents; 373 raw errors by the chain-level 12-month legality rule, 4 impossible pre-1995 provisionals, 43 suspected date typos, 7 confirmed genuine pre-GATT chains incl. the Lemelson and Natta 1954 families) |
+| `qc_flag` | Empty (clean, 99.98%), `invalid_priority_year` (260 patents; raw date corruptions, e.g. `0110-08-04` for 2010-08-04), `pre1970_review` (427 patents; 373 probable raw errors by the chain-level 12-month legality rule, 4 impossible pre-1995 provisionals, 43 suspected date typos, 7 confirmed genuine pre-GATT chains incl. the Lemelson and Natta 1954 families) |
 | `foreign_gap_months`, `foreign_window` | Legal-window diagnostics for the foreign claim: `within_12mo` / `grace_13_14` / `gap_15_24` / `pct_25_31` (PCT national-phase window) / `over_31` / `foreign_after_us`. Values are preserved, never recomputed — filter to your own tolerance |
 
 ## Validation summary
