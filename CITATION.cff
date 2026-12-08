@@ -5,7 +5,7 @@ authors:
   - family-names: "Noh"
     given-names: "Kyoungah"
 type: dataset
-doi: 10.5281/zenodo.22226012
+doi: 10.5281/zenodo.22226011
 repository-code: "https://github.com/knoh-albany/patentclock"
 license: MIT
 version: v3

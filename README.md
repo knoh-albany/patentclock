@@ -3,7 +3,7 @@
 **A standardized earliest-priority-date dataset for U.S. utility patents, 1980–2024.**
 
 Kyoungah Noh (Toss Insight) · Developed under the NBER Innovation Information Initiative (I3) Open Data Fellowship (2025)
-Data: https://doi.org/10.5281/zenodo.22226012 · Code: https://github.com/knoh-albany/patentclock · Paper: [SSRN preprint](https://ssrn.com/abstract=7468067) (under review) · Contact: knoh@toss.im
+Data: https://doi.org/10.5281/zenodo.22226011 · Code: https://github.com/knoh-albany/patentclock · Paper: [SSRN preprint](https://ssrn.com/abstract=7468067) (under review) · Contact: knoh@toss.im
 
 ## What this is
 
@@ -83,6 +83,6 @@ Expected checks are printed inline (row counts, qc_flag and foreign_window tabs,
 
 ## Citation
 
-> Noh, Kyoungah (2026). "PatentClock: Standardized Earliest Priority Dates for US Utility Patents." Manuscript in submission. Data: Zenodo, https://doi.org/10.5281/zenodo.22226012.
+> Noh, Kyoungah (2026). "PatentClock: Standardized Earliest Priority Dates for US Utility Patents." Manuscript in submission. Data: Zenodo, https://doi.org/10.5281/zenodo.22226011.
 
 License: data CC-BY-4.0, code MIT. Please also credit USPTO PatentsView as the underlying source.
