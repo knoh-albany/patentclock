@@ -18,7 +18,8 @@ Headline facts from the data: 65% of U.S. utility patents (filing years 1980–2
 | `patentclock_v3_250319_csv.zip.part-aa` … `-af` (6 parts) | Main dataset, zipped CSV, split into ~100 MB segments for reliable transfer. Reassemble before unzipping (see below) |
 | `patentclock_v3_250319_dta.zip.part-aa` … `-ai` (9 parts) | Same dataset as a zipped Stata `.dta`, split into ~100 MB segments |
 | `patent_priority_v3 (260809).do` | Full construction code (Stata). Rebuilds the dataset end-to-end from PatentsView bulk zips |
-| `figures_wpi (260903).do` | Replication code for Figures 1–3 |
+| `figures_wpi (260903).do` | Replication code for Figures 1–3 of the original submission |
+| `figures_wpi_R (261208).do` | Replication code for Figures 1–3 as revised: Figure 2 redrawn as stacked mutually exclusive bands (12–24 months, inclusive of 24, and strictly more than 24 months), Figure 3 recolored |
 | `validation_auto_compared.csv` | 300-patent stratified validation sample with front-page adjudications |
 | `validation_spotcheck_30.csv` | 30-patent spot-check of auto-matched cases |
 | `pre1970_review_classified.csv` | Classification of all pre-1970 priority dates (incl. the Lemelson submarine family) |
@@ -55,7 +56,7 @@ Built from four USPTO PatentsView bulk tables — `g_patent`, `g_application`, `
 | `foreign_country_filed`, `foreign_filing_date` | Earliest foreign priority claim, if any (empty if none) |
 | `family_size`, `family_order` | Documents in the domestic chain; this document's rank by filing date |
 | `patent_type`, `patent_title`, `wipo_kind`, `num_claims` | Bibliographic fields |
-| `qc_flag` | Empty (clean, 99.98%), `invalid_priority_year` (260 patents; raw date corruptions, e.g. `0110-08-04` for 2010-08-04), `pre1970_review` (427 patents; 88% provably raw errors via the 12-month legality rule, 6 confirmed genuine pre-GATT chains incl. Jerome Lemelson's 1954 family) |
+| `qc_flag` | Empty (clean, 99.98%), `invalid_priority_year` (260 patents; raw date corruptions, e.g. `0110-08-04` for 2010-08-04), `pre1970_review` (427 patents; 373 raw errors by the chain-level 12-month legality rule, 4 impossible pre-1995 provisionals, 43 suspected date typos, 7 confirmed genuine pre-GATT chains incl. the Lemelson and Natta 1954 families) |
 | `foreign_gap_months`, `foreign_window` | Legal-window diagnostics for the foreign claim: `within_12mo` / `grace_13_14` / `gap_15_24` / `pct_25_31` (PCT national-phase window) / `over_31` / `foreign_after_us`. Values are preserved, never recomputed — filter to your own tolerance |
 
 ## Validation summary
@@ -75,7 +76,7 @@ Requires Stata 16+ and the four PatentsView zips in `raw data/PatentsView (YYMMD
 
 ```stata
 do "patent_priority_v3 (260809).do"   // set `vintage' and `rawdir' at the top
-do "figures_wpi (260903).do"          // Figures 1-3
+do "figures_wpi_R (261208).do"        // Figures 1-3 (revised)
 ```
 
 Expected checks are printed inline (row counts, qc_flag and foreign_window tabs, Figure 1 cross-check targets).
