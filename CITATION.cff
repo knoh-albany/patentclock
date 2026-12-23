@@ -10,3 +10,12 @@ repository-code: "https://github.com/knoh-albany/patentclock"
 license: MIT
 version: v3
 date-released: 2026-09-08
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Noh"
+      given-names: "Kyoungah"
+  title: "PatentClock: standardized earliest priority dates for US utility patents"
+  journal: "World Patent Information"
+  year: 2026
+  notes: "Accepted for publication."
